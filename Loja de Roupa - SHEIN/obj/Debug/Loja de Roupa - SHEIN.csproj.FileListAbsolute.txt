@@ -1,0 +1,7 @@
+C:\Users\calebe.anascimento\Documents\Loja de Roupa - SHEIN\Loja de Roupa - SHEIN\obj\Debug\Loja de Roupa - SHEIN.csproj.AssemblyReference.cache
+C:\Users\calebe.anascimento\Documents\Loja de Roupa - SHEIN\Loja de Roupa - SHEIN\obj\Debug\Loja de Roupa - SHEIN.csproj.CoreCompileInputs.cache
+C:\Users\calebe.anascimento\Documents\Loja de Roupa - SHEIN\Loja de Roupa - SHEIN\bin\Debug\Loja de Roupa - SHEIN.exe.config
+C:\Users\calebe.anascimento\Documents\Loja de Roupa - SHEIN\Loja de Roupa - SHEIN\bin\Debug\Loja de Roupa - SHEIN.exe
+C:\Users\calebe.anascimento\Documents\Loja de Roupa - SHEIN\Loja de Roupa - SHEIN\bin\Debug\Loja de Roupa - SHEIN.pdb
+C:\Users\calebe.anascimento\Documents\Loja de Roupa - SHEIN\Loja de Roupa - SHEIN\obj\Debug\Loja de Roupa - SHEIN.exe
+C:\Users\calebe.anascimento\Documents\Loja de Roupa - SHEIN\Loja de Roupa - SHEIN\obj\Debug\Loja de Roupa - SHEIN.pdb
