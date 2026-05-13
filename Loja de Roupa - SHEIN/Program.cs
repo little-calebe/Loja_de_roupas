@@ -24,10 +24,10 @@ namespace Mercado_SENAC
                 Console.WriteLine("\nBem-Vindo a minha lojinha de roupas");
                 Console.WriteLine("Escolha o que você vai fazer\n");
 
-                Console.WriteLine("1 - Produtos");a
-                Console.WriteLine("2 - Clientes");vd
-                Console.WriteLine("3 - Funcionários");vm
-                Console.WriteLine("4 - Fornecedor");r
+                Console.WriteLine("1 - Produtos");
+                Console.WriteLine("2 - Clientes");
+                Console.WriteLine("3 - Funcionários");
+                Console.WriteLine("4 - Fornecedor");
                 Console.WriteLine("5 - Sair");
                 opcao = int.Parse(Console.ReadLine());
 
@@ -47,8 +47,11 @@ namespace Mercado_SENAC
                         break;
                     case 5:
                         Console.Clear();
-                        Console.ForegroundColor = ConsoleColor.Gray;
-                        Console.WriteLine(@" Tchau* ");
+                        Console.ForegroundColor = ConsoleColor.Magenta;
+                        Console.WriteLine(@"
+▀▀█▀▀ █▀▀ █──█ █▀▀█ █──█ ▀▀█ ─▀─ █▀▀▄ █──█ █▀▀█ 
+─░█── █── █▀▀█ █▄▄█ █──█ ▄▀─ ▀█▀ █──█ █▀▀█ █──█ 
+─░█── ▀▀▀ ▀──▀ ▀──▀ ─▀▀▀ ▀▀▀ ▀▀▀ ▀──▀ ▀──▀ ▀▀▀▀");
                         Console.ResetColor();
                         Console.WriteLine("\nAté mais, Volte Sempre");
                         Thread.Sleep(500);
